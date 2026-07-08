@@ -1,0 +1,9 @@
+# Личные данные — НИКОГДА не в git
+private/*
+!private/README.md
+
+# Сценарий фасилитатора (teaching-IP) — локально, не публикуется
+WORKSHOP.md
+
+# Прочее
+.DS_Store
